@@ -1,5 +1,5 @@
 {
-    "name": "vertexcoreai/barcode-csv-labels",
+    "name": "vertexcoreai/barcode-csv-label",
     "description": "Generate printable barcode labels from a product CSV (uses only name column).",
     "autoload": {
         "psr-4": {
@@ -19,3 +19,4 @@
         }
     }
 }
+
