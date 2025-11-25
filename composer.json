@@ -1,6 +1,7 @@
 {
     "name": "vertexcoreai/barcode-csv-label",
     "description": "Generate printable barcode labels from a product CSV (uses only name column).",
+    "license": "MIT",
     "autoload": {
         "psr-4": {
             "VertexCore\\BarcodeCsvLabels\\": "src/"
@@ -19,4 +20,5 @@
         }
     }
 }
+
 
