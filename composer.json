@@ -1,0 +1,21 @@
+{
+    "name": "vertexcoreai/barcode-csv-labels",
+    "description": "Generate printable barcode labels from a product CSV (uses only name column).",
+    "autoload": {
+        "psr-4": {
+            "VertexCore\\BarcodeCsvLabels\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.0",
+        "picqer/php-barcode-generator": "^2.4",
+        "maatwebsite/excel": "^3.1"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "VertexCore\\BarcodeCsvLabels\\BarcodeCsvLabelsServiceProvider"
+            ]
+        }
+    }
+}
